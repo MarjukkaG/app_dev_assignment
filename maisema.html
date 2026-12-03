@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maisemakuvat</title>
+    <link rel="stylesheet" href="tyylit.css">
+</head>
+<body>
+  <main class="layout">
+    
+    <div class="left-column">
+      <header class="site-title">
+        <h2>Maisemakuvat</h2>
+      </header>
+
+      <nav class="sidebar">
+        <a href="etusivu.html">Etusivu</a>
+        <a href="maisema.html" class="active">Maisemakuvat</a>
+        <a href="kukka.html">Kukkakuvat</a>
+        <a href="kissa.html">Kissakuvat</a>
+      </nav>
+    </div>
+
+    <div class="content">
+      
+      <div class="gallery">
+        <img src="kuvat/DSC_0020.jpg" loading="lazy" onclick="onClick(this)" alt="Auringonlasku" data-caption="Päijänne, Sysmä">
+        <img src="kuvat/DSC_1471.jpg" loading="lazy" onclick="onClick(this)" alt="Talvinen maisema" data-caption="Kymijoki, Heinola">
+        <img src="kuvat/DSC_3211.jpg" loading="lazy" onclick="onClick(this)" alt="Auringonlasku" data-caption="Päijänne, Sysmä">
+        <img src="kuvat/DSC_0712.jpg" loading="lazy" onclick="onClick(this)" alt="Iltataivas" data-caption="Päijänne, Sysmä">
+        <img src="kuvat/DSC_1644.jpg" loading="lazy" onclick="onClick(this)" alt="Talvinen auringonlasku" data-caption="Tähtiniemen silta, Heinola">
+        <img src="kuvat/DSC_0340.jpg" loading="lazy" onclick="onClick(this)" alt="Iltataivas" data-caption="Heinola">
+        <img src="kuvat/DSC_0141.jpg" loading="lazy" onclick="onClick(this)" alt="Auringonlasku" data-caption="Päijänne, Sysmä">
+        <img src="kuvat/DSC_1482.jpg" loading="lazy" onclick="onClick(this)" alt="Saravesi II" data-caption="Saravesi II, Heinola">
+        <img src="kuvat/DSC_2219.jpg" loading="lazy" onclick="onClick(this)" alt="Talviaurinko" data-caption="Kahvila Tyyrpuuri, Heinola">
+        <img src="kuvat/DSC_4674.jpg" loading="lazy" onclick="onClick(this)" alt="Auringonlasku" data-caption="Ruotsalainen-järvi, Heinola">
+        <img src="kuvat/DSC_1329.jpg" loading="lazy" onclick="onClick(this)" alt="Talvinen auringonlasku" data-caption="Kananiitynlahti, Heinola">
+        <img src="kuvat/DSC_0690.jpg" loading="lazy" onclick="onClick(this)" alt="Talvinen maisema" data-caption="Tähtiniemen silta, Heinola">
+      </div>
+    </div>
+  
+  </main>
+
+  <div id="lightbox" onclick="closeLightbox()">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+    <div id="lightbox-caption"></div>
+  </div>
+
+<script>
+  function onClick(img) {
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const caption = document.getElementById("lightbox-caption");
+    
+    lightboxImg.src = img.src;
+
+    const text = img.dataset.caption || img.alt;
+
+    caption.textContent = text;
+    caption.style.display = text ? "block" : "none";
+    
+    lightbox.style.display = "flex";
+  }
+
+  function closeLightbox() {
+    document.getElementById("lightbox").style.display = "none";
+  }
+</script>
+   
+<div class="footer">
+        &copy; Marjukka Greve 2026
+</div>
+
+</body>
+</html>

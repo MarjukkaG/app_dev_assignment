@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kukkakuvat</title>
+    <link rel="stylesheet" href="tyylit.css">
+</head>
+<body>
+
+  <main class="layout">
+    
+    <div class="left-column">
+      <header class="site-title">
+        <h2>Kukkakuvat</h2>
+      </header>
+      
+      <nav class="sidebar">
+        <a href="etusivu.html">Etusivu</a>
+        <a href="maisema.html">Maisemakuvat</a>
+        <a href="kukka.html" class="active">Kukkakuvat</a>
+        <a href="kissa.html">Kissakuvat</a>
+      </nav>
+    </div>
+    
+    <div class="content">
+      <div class="flower-gallery">
+        <div class="flower-card">
+          <img src="kuvat/DSC_4943.jpg" loading="lazy" onclick="onClick(this)" alt="Unikko">
+          <p>Unikko</p>
+        </div>
+
+        <div class="flower-card">
+          <img src="kuvat/DSC_0001.jpg" loading="lazy" onclick="onClick(this)" alt="Petunia">
+          <p>Petunia</p>
+        </div>
+
+        <div class="flower-card">
+          <img src="kuvat/DSC_1771.jpg" loading="lazy" onclick="onClick(this)" alt="Ihmeköynnös">
+          <p>Ihmeköynnös</p>
+        </div>
+
+        <div class="flower-card">
+          <img src="kuvat/DSC_0003.jpg" loading="lazy" onclick="onClick(this)" alt="Ruusu">
+          <p>Ruusu</p>
+        </div>
+      
+        <div class="flower-card">
+          <img src="kuvat/DSC_2051.jpg" loading="lazy" onclick="onClick(this)" alt="Villiorvokki"> 
+          <p>Villiorvokki</p>
+        </div>
+      
+        <div class="flower-card">
+          <img src="kuvat/DSC_1767.jpg" loading="lazy" onclick="onClick(this)" alt="Ihmeköynnös">
+          <p>Ihmeköynnös</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+<div id="lightbox" onclick="closeLightbox()">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" src="" alt=""> >
+  </div>
+
+<script>
+  function onClick(img) {
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    
+    lightboxImg.src = img.src;
+    lightbox.style.display = "flex";
+  }
+
+  function closeLightbox() {
+    document.getElementById("lightbox").style.display = "none";
+  }
+</script>
+
+<div class="footer">
+      &copy; Marjukka Greve 2026
+</div>
+  
+</body>
+</html>
+

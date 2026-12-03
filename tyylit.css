@@ -1,0 +1,232 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lucida Sans Unicode';
+    font-size: 20px;
+    margin: 0;
+    background-color: rgb(224, 231, 243);
+}
+
+.layout {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    align-items: flex-start;
+}
+
+.left-column {
+    position: sticky;
+    top: 40px;
+    margin-left: 50px;
+    margin-right: 80px;
+    width: 350px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.site-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.site-title h1 {
+    margin: 0;
+}
+
+.author {
+    margin-top: 8px;
+    font-style: italic;
+}
+
+.sidebar {
+    margin-bottom: 80px;
+    flex-direction: column;
+    width: 100%;
+    height: 380px; 
+    justify-content: flex-start;    
+    align-items: center;    
+    background-color: rgb(74, 84, 104);
+    padding-top: 24px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.sidebar a {
+    display: block;
+    width: auto;
+    color: #f4f4f4;
+    text-align: center;
+    text-decoration: none;
+    padding: 26px 0;
+    font-size: 22px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.sidebar a:hover {
+    color: #1c1e1f;
+    transform: scale(1.2);
+}
+
+.sidebar a.active {
+    border-bottom: 2px solid #f4f4f4;
+}
+
+.slideshow-wrapper {
+    flex: 1;
+    margin-top: 80px;
+    margin-left: 80px;
+    max-width: 1600px;
+    height: 900px;       
+    border-radius: 20px;
+    overflow: hidden; 
+}     
+
+.slideshow {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;         
+}
+
+.gallery {
+    margin-top: 80px;
+    column-count: 3;
+    column-gap: 20px;
+
+}
+
+.gallery img {
+    width: 100%;
+    max-height: 700px;
+    margin-bottom: 20px;
+    break-inside: avoid;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    cursor: zoom-out;
+}
+
+#lightbox-img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    display: block;
+}
+
+#lightbox-caption {
+    display: none;
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #eee;
+    font-size: 18px;
+    text-align: center;
+    max-width: 85%;
+    padding: 14px 20px;
+    background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.75),
+    rgba(0,0,0,0)
+    );
+
+    border-radius: 8px;
+    pointer-events: none;
+}
+
+#lightbox .close {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+.flower-gallery {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(600px, 1fr));
+    gap: 32px;
+    cursor: pointer;
+}
+
+.flower-card {
+    text-align: center;
+}
+
+.flower-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;     
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flower-card img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.35);
+}
+
+
+.flower-card p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.cat-editorial {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr;
+    grid-auto-rows: 420px;
+    gap: 32px;
+    margin-top: 60px;
+}
+
+.cat-editorial .featured {
+    grid-row: span 2;
+}
+
+.cat-editorial img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    cursor: pointer;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cat-editorial img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.35);
+}
+
+.footer {
+    font-size: 16px;
+    margin-top: 130px;
+    height: 40px;
+    padding-top: 8px;
+    text-align: center;
+    color: #fff;
+    background-color: rgb(74, 84, 104);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+

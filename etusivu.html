@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etusivu</title>
+    <link rel="stylesheet" href="tyylit.css">
+</head>
+<body>
+  <main class="layout">
+    
+    <div class="left-column">
+      <header class="site-title">
+        <h1>~ Kuvaportfolio ~</h1>
+        <p class="author">Marjukka Greve</p>
+      </header>
+
+      <!-- Navigointi -->
+      <nav class="sidebar">
+        <a href="etusivu.html" class="active">Etusivu</a>
+        <a href="maisema.html">Maisemakuvat</a>
+        <a href="kukka.html">Kukkakuvat</a>
+        <a href="kissa.html">Kissakuvat</a>
+      </nav>
+
+      <p>Tässä portfoliossa esittelen valokuvausharrastukseni tuotoksia muutaman viime vuoden ajalta.</p>
+      <p>Pidän erityisesti auringonlaskujen kuvaamisesta, mutta myös muunlaisten maisemien ja kukkien kuvaaminen on minulle mieleistä.</p>
+      <p>Kissani, rodultaan brittiläinen lyhytkarva, on myös usein kuvauskohteenani.</p>
+    </div>
+
+    <div class="content">
+      <!-- SlideShow -->
+      <div class="slideshow-wrapper">
+        <img class="slideshow" src="kuvat/DSC_0031.jpg" alt="">
+        <img class="slideshow" src="kuvat/DSC_0726.jpg" alt="">
+        <img class="slideshow" src="kuvat/DSC_1024.jpg" alt="">
+        <img class="slideshow" src="kuvat/DSC_1616.jpg" alt="">
+      </div>
+    </div>
+
+  </main>
+  
+  <div class="footer">
+        &copy; Marjukka Greve 2026
+  </div>
+
+
+
+<script>
+  // SlideShow - kuva vaihtuu 3 sekunnin välein
+  var myIndex = 0;
+  carousel();
+
+  function carousel() {
+    var i;
+    var x = document.getElementsByClassName("slideshow");
+    for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+    }
+    myIndex++;
+    if (myIndex > x.length) {myIndex = 1}
+    x[myIndex-1].style.display = "block";
+    setTimeout(carousel, 3000);
+  }
+</script>
+</body>
+</html>

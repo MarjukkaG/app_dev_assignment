@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kissakuvat</title>
+    <link rel="stylesheet" href="tyylit.css">
+</head>
+<body>
+  <main class="layout">
+    
+    <div class="left-column">
+      <header class="site-title">
+        <h2>Kissakuvat</h2>
+      </header>
+
+      <nav class="sidebar">
+        <a href="etusivu.html">Etusivu</a>
+        <a href="maisema.html">Maisemakuvat</a>
+        <a href="kukka.html">Kukkakuvat</a>
+        <a href="kissa.html" class="active">Kissakuvat</a>
+      </nav>
+    </div>
+
+    <div class="content">
+      <div class="cat-editorial">
+        <img src="kuvat/DSC_1112.jpg" class="featured" loading="lazy" onclick="onClick(this)" alt="Luisa-kissa"> 
+        <img src="kuvat/DSC_2084.jpg" loading="lazy" onclick="onClick(this)" alt="Luisa-kissa">    
+        <img src="kuvat/DSC_2221.jpg" loading="lazy" onclick="onClick(this)" alt="Luisa-kissa">
+        <img src="kuvat/DSC_3331.jpg" loading="lazy" onclick="onClick(this)" alt="Luisa-kissa">
+        <img src="kuvat/DSC_5454.jpg" loading="lazy" onclick="onClick(this)" alt="Luisa-kissa">
+        <img src="kuvat/DSC_2048.jpg" loading="lazy" onclick="onClick(this)" alt="Luisa-kissa">
+      </div>
+    </div>
+
+  </main>
+  
+<div id="lightbox" onclick="closeLightbox()">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" src="" alt="">>
+  </div>
+
+<script>
+  function onClick(img) {
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    
+    lightboxImg.src = img.src;
+    lightbox.style.display = "flex";
+  }
+
+  function closeLightbox() {
+    document.getElementById("lightbox").style.display = "none";
+  }
+</script>
+
+  
+  
+  <div class="footer">
+        &copy; Marjukka Greve 2026
+  </div>
+</body>
+</html>
+
+
